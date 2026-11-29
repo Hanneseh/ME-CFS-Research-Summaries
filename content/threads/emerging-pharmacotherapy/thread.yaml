@@ -25,6 +25,7 @@ topics:
 - Microtesla Magnetic Therapy
 - Virtual Reality Exergaming
 - Low-Dose Aripiprazole (LDA)
+- Transdermal Nicotine Patches
 aliases: []
 related_threads:
 - clinical-characterization-epidemiology
@@ -98,6 +99,7 @@ en:
     - Durable, clinically meaningful benefit from short-course low-dose prednisolone or B1/B6/B12 in post-COVID syndrome; PreVitaCOV excluded bedridden patients.
     - A single severe-ME/CFS vaccine case with transient improvement and relapse does not establish treatment efficacy or safety.
     - Efficacy or safety of low-dose aripiprazole (LDA) in Long COVID or ME/CFS; Stanford's 50-patient retrospective Long COVID review reported improved functional status scores without significant symptom-score reductions, lacked a control group, excluded pre-COVID ME/CFS, and was heavily confounded by concomitant LDN use.
+    - Efficacy or safety of transdermal nicotine patches in Long COVID or ME/CFS; an uncontrolled Australian clinic quality-assurance survey preprint (n=101) reported mixed responses (27% marked improvement, 33% slight, 41% none or worsening, and 18% side effects outweighing benefit) without placebo control, blinding, or peer review.
   - status: limitations
     label: Key limitations
     items:
@@ -178,6 +180,7 @@ de:
     - Dauerhafter, klinisch bedeutsamer Nutzen einer kurzen niedrigdosierten Prednisolon-Therapie oder von Vitamin B1/B6/B12 beim Post-COVID-Syndrom; PreVitaCOV schloss bettlägerige Patientinnen und Patienten aus.
     - Ein einzelner Fall einer schweren ME/CFS-Erkrankung mit vorübergehender Besserung und anschließendem Rückfall nach Impfung belegt weder Wirksamkeit noch Sicherheit einer Behandlung.
     - Wirksamkeit oder Sicherheit von niedrigdosiertem Aripiprazol (LDA) bei Long COVID oder ME/CFS; die retrospektive Stanford-Auswertung zu 50 Long-COVID-Betroffenen berichtete bessere Funktionsscores ohne signifikante Symptomrückgänge, hatte keine Kontrollgruppe, schloss vorbestehendes ME/CFS aus und war stark durch gleichzeitige LDN-Einnahme überlagert.
+    - Wirksamkeit oder Sicherheit transdermaler Nikotinpflaster bei Long COVID oder ME/CFS; ein unkontrolliertes, nicht begutachtetes Preprint einer australischen Klinikumfrage (n=101) berichtete gemischte Erfahrungen (27 % deutliche Besserung, 33 % leichte Besserung, 41 % kein Nutzen oder Verschlechterung, 18 % überwiegende Nebenwirkungen) ohne Placebokontrolle oder Verblindung.
   - status: limitations
     label: Wesentliche Einschränkungen
     items:

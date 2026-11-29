@@ -1,0 +1,82 @@
+id: "2026-11-29"
+date: "2026-11-29"
+period_from: "2026-11-22"
+period_to: "2026-11-29"
+added_entries:
+  - thread: pem-exercise-physiology
+    entry_id: 2026-11-23_cisco-21-secondary-analysis-resistance-exercise-me-cfs-like-long-covid
+    action: added
+  - thread: emerging-pharmacotherapy
+    entry_id: 2026-11-20_clinic-nineteen-nicotine-patch-quality-assurance-survey-long-covid
+    action: added
+  - thread: clinical-characterization-epidemiology
+    entry_id: 2026-11-10_german-awmf-s2k-guideline-long-post-covid-020-027
+    action: added
+  - thread: clinical-characterization-epidemiology
+    entry_id: 2026-11-26_plrc-international-survey-covid-19-reinfections-long-covid-pem
+    action: added
+  - thread: clinical-characterization-epidemiology
+    entry_id: 2026-11-20_german-survey-mental-illness-stigma-rejection-psychologization-long-covid
+    action: added
+en:
+  title: "German S2k Guideline, CISCO-21 Resistance Exercise Caveats & Nicotine Patch Survey"
+  lead: "A practical orientation batch with no newly proven therapies: Germany upgraded its national Long-/Post-COVID guideline to formal S2k consensus explicitly recognizing ME/CFS and PEM, a post-hoc CISCO-21 trial analysis showed low adherence and only a modest walking-distance edge for resistance exercise in ME/CFS-like Long COVID, an uncontrolled clinic survey reported mixed experiences with nicotine patches, and two large surveys examined COVID-19 reinfection risks and psychologization assumptions."
+  highlights:
+    - tag: "Care & guidelines"
+      title: "German AWMF S2k Long-/Post-COVID guideline (020-027) formally recognizes ME/CFS and PEM"
+      summary: |
+        More than 40 German medical societies and patient organizations upgraded the 2021 S1 Long-/Post-COVID guideline to a formal **S2k consensus guideline** (AWMF 020-027, Version 5.0, valid through 2031) with 34 recommendations across 10 symptom complexes—including fatigue with explicit consideration of ME/CFS and PEM, brain fog, and POTS. It states plainly that no universal diagnostic biomarker or causal cure exists yet and centers clinical care on structured exclusion diagnostics and individualized symptom management.
+      links:
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-11-10_german-awmf-s2k-guideline-long-post-covid-020-027
+    - tag: "Exercise & treatment caveats"
+      title: "CISCO-21 resistance exercise subgroup and Clinic Nineteen nicotine patch survey both urge caution"
+      summary: |
+        In a post-hoc secondary analysis of the randomized **CISCO-21** Long COVID trial (n=106 DSQ completers; 45 with a DSQ-defined ME/CFS-like phenotype), tailored home resistance exercise yielded a modest median walking-distance gain over usual care (+35 m vs. +25 m, wide overlap) alongside markedly lower adherence in the ME/CFS-like group (**36.4%** vs. 60.9%), no 2-day CPET, and an ambulatory cohort that excluded severe bedbound ME/CFS. Separately, an uncontrolled Australian clinic quality-assurance survey preprint (n=101) of **transdermal nicotine patches** in Long COVID reported 27% decided/vast improvement, 33% slight improvement, and **41% no benefit or worsening** (with 18% reporting side effects outweighed benefits)—reinforcing the need for randomized placebo-controlled trials rather than self-experimentation.
+      links:
+        - thread: pem-exercise-physiology
+          entry_id: 2026-11-23_cisco-21-secondary-analysis-resistance-exercise-me-cfs-like-long-covid
+        - thread: emerging-pharmacotherapy
+          entry_id: 2026-11-20_clinic-nineteen-nicotine-patch-quality-assurance-survey-long-covid
+    - tag: "Epidemiology & clinical context"
+      title: "Patient-led reinfection survey (n=3,382) and German stigma survey (n=1,398)"
+      summary: |
+        An international Patient-Led Research Collaborative retrospective survey (n=3,382) linked two self-reported COVID-19 infections to roughly double the adjusted odds of Long COVID (aOR 2.16) and three or more to nearly fourfold odds (aOR 3.76) relative to one infection, alongside higher odds of severe fatigue and PEM, though observational recall and selection biases preclude causal proof. In Germany, a cross-sectional survey of 1,398 adults with Long COVID found no evidence that mental-illness stigma explains patients' strong rejection of psychological illness models (92% rejected psychologization; 97% endorsed biological attribution).
+      links:
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-11-26_plrc-international-survey-covid-19-reinfections-long-covid-pem
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-11-20_german-survey-mental-illness-stigma-rejection-psychologization-long-covid
+  what_to_skip_or_caveats: |
+    None of the five additions establishes a new proven treatment or diagnostic biomarker, and none specifically studied bedbound severe ME/CFS. The nicotine patch report is an uncontrolled, non-peer-reviewed clinic survey preprint, CISCO-21 is a small post-hoc ambulatory Long COVID subgroup analysis, and the reinfection and stigma papers are cross-sectional online surveys. If you are short on energy, read the German S2k guideline summary and the CISCO-21 / nicotine patch caveats above.
+de:
+  title: "Deutsche S2k-Leitlinie, CISCO-21-Krafttraining-Grenzen & Nikotinpflaster-Umfrage"
+  lead: "Ein praxisnahes Orientierungs-Update ohne neu belegte Therapien: Deutschland hat seine nationale Long-/Post-COVID-Leitlinie auf einen formalen S2k-Konsens mit ausdrücklicher Berücksichtigung von ME/CFS und PEM hochgestuft, eine CISCO-21-Sekundäranalyse zeigt geringe Therapietreue und nur einen kleinen Gehstreckenvorteil für Krafttraining bei ME/CFS-ähnlichem Long COVID, eine unkontrollierte Klinikumfrage dokumentiert gemischte Erfahrungen mit Nikotinpflastern, und zwei große Befragungen untersuchen Reinfektionsrisiken sowie Psychologisierungs-Annahmen."
+  highlights:
+    - tag: "Versorgung & Leitlinien"
+      title: "Deutsche AWMF-S2k-Leitlinie Long-/Post-COVID (020-027) berücksichtigt ME/CFS und PEM ausdrücklich"
+      summary: |
+        Über 40 deutsche Fachgesellschaften und Patientenvertretungen haben die S1-Leitlinie von 2021 zu einer formal konsentierten **S2k-Leitlinie** (AWMF 020-027, Version 5.0, gültig bis 2031) mit 34 Empfehlungen zu zehn Symptomkomplexen weiterentwickelt – darunter Fatigue mit ausdrücklichem Bezug zu ME/CFS und PEM, Brain Fog sowie POTS. Sie benennt klar, dass bislang weder ein universeller Diagnose-Biomarker noch eine ursächliche Therapie existieren, und stellt strukturierte Ausschlussdiagnostik sowie individuelle symptomorientierte Versorgung in den Mittelpunkt.
+      links:
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-11-10_german-awmf-s2k-guideline-long-post-covid-020-027
+    - tag: "Belastung & Therapie-Einordnung"
+      title: "CISCO-21-Krafttraining-Untergruppe und Nikotinpflaster-Umfrage mahnen zur Zurückhaltung"
+      summary: |
+        In einer Post-hoc-Sekundäranalyse der randomisierten **CISCO-21**-Long-COVID-Studie (n=106 mit DSQ; 45 mit DSQ-definiertem ME/CFS-ähnlichem Phänotyp) brachte angepasstes Krafttraining zu Hause nur einen geringen medianen Gehstreckenvorteil gegenüber der Regelversorgung (+35 m vs. +25 m bei starker Überlappung), während die Therapietreue in der ME/CFS-ähnlichen Gruppe deutlich niedriger lag (**36,4 %** vs. 60,9 %); zudem fehlte eine zweitägige CPET, und schwer betroffene Bettlägerige waren in der ambulanten Kohorte ausgeschlossen. Unabhängig davon berichtete ein unkontrolliertes Preprint einer australischen Klinikumfrage (n=101) zu **transdermalen Nikotinpflastern** bei Long COVID 27 % deutliche Besserung, 33 % leichte Besserung und **41 % keinen Nutzen oder Verschlechterung** (bei 18 % überwogen Nebenwirkungen) – ein klares Argument für randomisierte Studien statt Selbstversuchen.
+      links:
+        - thread: pem-exercise-physiology
+          entry_id: 2026-11-23_cisco-21-secondary-analysis-resistance-exercise-me-cfs-like-long-covid
+        - thread: emerging-pharmacotherapy
+          entry_id: 2026-11-20_clinic-nineteen-nicotine-patch-quality-assurance-survey-long-covid
+    - tag: "Epidemiologie & klinischer Kontext"
+      title: "Patientengeführte Reinfektionsstudie (n=3.382) und deutsche Stigma-Umfrage (n=1.398)"
+      summary: |
+        Eine internationale retrospektive Umfrage der Patient-Led Research Collaborative (n=3.382) verknüpfte zwei selbstberichtete COVID-19-Infektionen mit etwa doppelt so hohen (aOR 2,16) und drei oder mehr mit fast vierfach höheren Chancen auf Long COVID (aOR 3,76) gegenüber einer Einzelinfektion – samt höheren Chancen auf schwere Fatigue und PEM, wenngleich Erinnerungs- und Selektionsbias keinen Kausalbeweis erlauben. In Deutschland fand eine Querschnittsbefragung von 1.398 Erwachsenen mit Long COVID keinen Beleg dafür, dass Angst vor dem Stigma psychischer Erkrankungen die starke Ablehnung psychologischer Erklärungsmodelle (92 % Ablehnung, 97 % biologische Zuschreibung) erklärt.
+      links:
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-11-26_plrc-international-survey-covid-19-reinfections-long-covid-pem
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-11-20_german-survey-mental-illness-stigma-rejection-psychologization-long-covid
+  what_to_skip_or_caveats: |
+    Keiner der fünf Neuzugänge etabliert eine neue belegte Therapie oder einen Diagnose-Biomarker, und keine Studie untersuchte gezielt bettlägeriges schweres ME/CFS. Der Nikotinpflaster-Bericht ist ein unkontrolliertes, nicht begutachtetes Umfrage-Preprint, CISCO-21 eine kleine ambulante Post-hoc-Subgruppenanalyse und die Reinfektions- sowie Stigma-Arbeiten sind Online-Querschnittsbefragungen. Wer wenig Energie hat, kann sich auf die deutsche S2k-Leitlinie und die Einordnung zu CISCO-21 sowie Nikotinpflastern beschränken.
