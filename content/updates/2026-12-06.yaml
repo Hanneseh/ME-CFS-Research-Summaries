@@ -1,0 +1,82 @@
+id: "2026-12-06"
+date: "2026-12-06"
+period_from: "2026-11-29"
+period_to: "2026-12-06"
+added_entries:
+  - thread: immunoadsorption-apheresis
+    entry_id: 2026-11-27_matthes-two-center-immunoadsorption-pilot-pcs-pvs-spike-stratification
+    action: added
+  - thread: emerging-pharmacotherapy
+    entry_id: 2026-11-26_hohberger-recover-nine-month-bc007-rovunaptabin-cohort-preprint
+    action: added
+  - thread: mitochondrial-metabolic-dysfunction
+    entry_id: 2026-11-30_baritussio-tryptophan-metabolism-kynurenic-acid-high-subgroup-mecfs
+    action: added
+  - thread: low-dose-naltrexone
+    entry_id: 2026-12-01_stanford-retrospective-ldn-230-long-covid-ofid-abstract
+    action: added
+  - thread: pem-exercise-physiology
+    entry_id: 2026-11-30_nih-aerobic-exercise-rct-post-acute-covid-pem-untested
+    action: added
+en:
+  title: "Immunoadsorption & BC007 Follow-Ups, Tryptophan Subgroup Signal, Stanford LDN Cohort & NIH Exercise Boundary"
+  lead: "Five new studies across five threads add follow-up data, subgroup hypotheses, and evidence boundaries without delivering a newly proven therapy: an uncontrolled German immunoadsorption pilot (n=101) linked higher short-term response to spike-negative status while ME/CFS and PEM gains faded by 1.5 years, a small preprint reported nine-month Bell score gains after BC007 against an external cohort, a pre-pandemic ME/CFS metabolomics study identified a putative kynurenic acid-high subgroup, a Stanford conference abstract tracked 230 Long COVID patients on LDN, and an NIH aerobic exercise RCT explicitly left PEM and ME/CFS untested."
+  highlights:
+    - tag: "Autoantibody-targeted follow-ups"
+      title: "Two-center immunoadsorption pilot (n=101) and 9-month BC007 follow-up preprint lack randomized controls"
+      summary: |
+        In a prospective two-center observational pilot (*Frontiers in Immunology*, n=101 PCS/PVS patients with Bell ≤50 and ≥2 functional GPCR autoantibodies), **48.1%** (37/77 evaluable) met the ≥10% SF-36 PF primary endpoint at six weeks after **immunoadsorption**, and spike-negative patients responded more often than spike-positive patients (**63.2% vs. 34.6%**, OR 3.24)—yet CCC and PEM scores returned to baseline by **1.5 years**, and the lack of a sham control leaves negative sham-controlled trials (IAMPOCO) intact. Separately, a *medRxiv* preprint compared 24 prior reCOVer trial participants nine months after a single dose of **rovunaptabin (BC007)** against 64 independently recruited BC007-naive controls (+9.71 adjusted Bell points, p=0.017)—a small non-randomized external comparison awaiting blinded controlled trials and unpublished BLOC phase II results.
+      links:
+        - thread: immunoadsorption-apheresis
+          entry_id: 2026-11-27_matthes-two-center-immunoadsorption-pilot-pcs-pvs-spike-stratification
+        - thread: emerging-pharmacotherapy
+          entry_id: 2026-11-26_hohberger-recover-nine-month-bc007-rovunaptabin-cohort-preprint
+    - tag: "Metabolic stratification"
+      title: "Pre-pandemic ME/CFS study identifies lower serotonin and a putative kynurenic acid-high subgroup"
+      summary: |
+        A University of Padua case-control study (*Frontiers in Medicine*, n=55 pre-pandemic ME/CFS vs. 55 matched controls) found lower plasma serotonin (aOR 0.26) and a higher **kynurenic acid/kynurenine ratio** (aOR 7.97, both q < 0.001). Exploratory clustering singled out a putative kynurenic acid-high subgroup (n=19), though it did not differ in clinical severity or symptom burden and still requires independent replication before any diagnostic or therapeutic use.
+      links:
+        - thread: mitochondrial-metabolic-dysfunction
+          entry_id: 2026-11-30_baritussio-tryptophan-metabolism-kynurenic-acid-high-subgroup-mecfs
+    - tag: "LDN & exercise caveats"
+      title: "Stanford 230-patient LDN abstract and NIH aerobic exercise RCT both highlight strict evidence boundaries"
+      summary: |
+        An IDWeek conference abstract from the Stanford Long COVID Clinic (*OFID*) reported modest per-year symptom reductions across 230 patients retained on **low-dose naltrexone** (median 4.0 mg/day, mean 375.5 days), but strong selection bias (only 230 of 925 reviewed charts met ≥2-visit inclusion) and no placebo group mean randomized trials remain decisive. In parallel, a small NIH Clinical Center RCT (*Scientific Reports*, n=40) found supervised **aerobic exercise** improved 6-minute walk distance (+38 m) in broad post-acute COVID-19, while the authors explicitly warned that applicability to **PEM or ME/CFS** remains untested.
+      links:
+        - thread: low-dose-naltrexone
+          entry_id: 2026-12-01_stanford-retrospective-ldn-230-long-covid-ofid-abstract
+        - thread: pem-exercise-physiology
+          entry_id: 2026-11-30_nih-aerobic-exercise-rct-post-acute-covid-pem-untested
+  what_to_skip_or_caveats: |
+    None of the five additions establishes a proven treatment or clinical diagnostic test, and none evaluated bedbound very severe ME/CFS. The immunoadsorption cohort and Stanford LDN conference abstract are uncontrolled, and the BC007 follow-up preprint uses only a non-randomized external comparison—none can override negative randomized trials; the tryptophan paper is an exploratory cross-sectional metabolomics study; and the NIH aerobic exercise trial explicitly did not test PEM or ME/CFS. If you are short on energy, read the immunoadsorption/BC007 caveats and the NIH exercise boundary above.
+de:
+  title: "Immunadsorptions- & BC007-Verlaufsdaten, Tryptophan-Subgruppe, Stanford-LDN-Kohorte & NIH-Trainingsgrenze"
+  lead: "Fünf neue Arbeiten aus fünf Strängen liefern Verlaufsdaten, Subgruppen-Hypothesen und Evidenzgrenzen, aber keine neu belegte Therapie: Eine unkontrollierte deutsche Immunadsorptions-Pilotstudie (n=101) fand häufigeres Ansprechen bei Spike-Negativen bei gleichzeitigem Nachlassen der ME/CFS- und PEM-Effekte nach 1,5 Jahren, ein kleines Preprint verglich 9-Monats-Bell-Werte nach BC007 mit einer externen Kohorte, eine präpandemische ME/CFS-Metabolomikstudie fand eine mögliche Kynurensäure-hohe Subgruppe, ein Stanford-Abstract begleitete 230 Long-COVID-Betroffene unter LDN, und eine NIH-Ausdauerstudie ließ PEM und ME/CFS ausdrücklich ungeprüft."
+  highlights:
+    - tag: "Verlaufsdaten zu Autoantikörper-Ansätzen"
+      title: "Zweizentrische Immunadsorptions-Pilotstudie (n=101) und 9-Monats-BC007-Preprint bleiben ohne randomisierte Kontrolle"
+      summary: |
+        In einer prospektiven zweizentrischen Beobachtungsstudie (*Frontiers in Immunology*, n=101 PCS-/PVS-Betroffene mit Bell ≤50 und ≥2 funktionellen GPCR-Autoantikörpern) erreichten **48,1 %** (37/77 auswertbar) nach sechs Wochen das SF-36-PF-Ziel nach **Immunadsorption**, wobei Spike-negative Personen häufiger ansprachen als Spike-positive (**63,2 % vs. 34,6 %**, OR 3,24) – nach **1,5 Jahren** kehrten CCC- und PEM-Werte jedoch auf das Ausgangsniveau zurück, und ohne Scheinarm bleiben negative scheinkontrollierte Studien (IAMPOCO) maßgeblich. Separat verglich ein *medRxiv*-Preprint 24 frühere reCOVer-Teilnehmende neun Monate nach einmaligem **Rovunaptabin (BC007)** mit 64 extern rekrutierten BC007-naiven Personen (+9,71 adjustierte Bell-Punkte, p=0,017) – ein kleiner nicht-randomisierter Vergleich vor verblindeten Langzeitstudien und den noch unveröffentlichten BLOC-Phase-II-Daten.
+      links:
+        - thread: immunoadsorption-apheresis
+          entry_id: 2026-11-27_matthes-two-center-immunoadsorption-pilot-pcs-pvs-spike-stratification
+        - thread: emerging-pharmacotherapy
+          entry_id: 2026-11-26_hohberger-recover-nine-month-bc007-rovunaptabin-cohort-preprint
+    - tag: "Metabolische Stratifizierung"
+      title: "Präpandemische ME/CFS-Studie findet niedrigeres Serotonin und mögliche Kynurensäure-hohe Subgruppe"
+      summary: |
+        Eine Fall-Kontroll-Studie der Universität Padua (*Frontiers in Medicine*, n=55 präpandemisches ME/CFS vs. 55 passende Kontrollen) fand niedrigeres Plasma-Serotonin (aOR 0,26) und ein erhöhtes **Kynurensäure/Kynurenin-Verhältnis** (aOR 7,97, beide q < 0,001). Exploratives Clustering zeigte eine mögliche Kynurensäure-hohe Subgruppe (n=19), die sich jedoch in Schweregrad und Symptomlast nicht unterschied und vor jeder diagnostischen oder therapeutischen Nutzung unabhängig repliziert werden muss.
+      links:
+        - thread: mitochondrial-metabolic-dysfunction
+          entry_id: 2026-11-30_baritussio-tryptophan-metabolism-kynurenic-acid-high-subgroup-mecfs
+    - tag: "LDN- & Trainings-Grenzen"
+      title: "Stanford-LDN-Abstract (n=230) und NIH-Ausdauerstudie markieren klare Evidenzgrenzen"
+      summary: |
+        Ein IDWeek-Konferenz-Abstract der Stanford Long COVID Clinic (*OFID*) berichtete über leichte jährliche Symptomrückgänge bei 230 Personen unter **Low-Dose-Naltrexon** (im Median 4,0 mg/Tag, im Mittel 375,5 Tage), doch starkes Selektionsbias (nur 230 von 925 geprüften Akten erfüllten den Einschluss) und fehlende Placebokontrolle lassen randomisierte Studien entscheidend bleiben. Parallel verbesserte betreutes **Ausdauertraining** in einer kleinen NIH-RCT (*Scientific Reports*, n=40) die 6-Minuten-Gehstrecke (+38 m) bei breitem Post-COVID, während die Autorinnen und Autoren ausdrücklich warnten, dass die Übertragbarkeit auf **PEM oder ME/CFS** ungeprüft bleibt.
+      links:
+        - thread: low-dose-naltrexone
+          entry_id: 2026-12-01_stanford-retrospective-ldn-230-long-covid-ofid-abstract
+        - thread: pem-exercise-physiology
+          entry_id: 2026-11-30_nih-aerobic-exercise-rct-post-acute-covid-pem-untested
+  what_to_skip_or_caveats: |
+    Keiner der fünf Neuzugänge belegt eine neue Therapie oder einen klinischen Diagnosetest, und keine Arbeit untersuchte bettlägeriges sehr schweres ME/CFS. Die Immunadsorptions-Kohorte und das Stanford-LDN-Abstract sind unkontrolliert, und das BC007-Verlaufs-Preprint nutzt lediglich einen nicht-randomisierten externen Vergleich – keine dieser Arbeiten kann negative randomisierte Studien aushebeln; die Tryptophan-Studie ist eine explorative Querschnitts-Metabolomik-Analyse; und die NIH-Ausdauerstudie hat PEM und ME/CFS ausdrücklich nicht getestet. Wer wenig Energie hat, kann sich auf die Einordnung zu Immunadsorption/BC007 und die NIH-Trainingsgrenze oben beschränken.
