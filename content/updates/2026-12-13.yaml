@@ -1,0 +1,82 @@
+id: "2026-12-13"
+date: "2026-12-13"
+period_from: "2026-12-06"
+period_to: "2026-12-13"
+added_entries:
+  - thread: clinical-characterization-epidemiology
+    entry_id: 2026-12-03_bmftr-early-clinical-trials-funding-call-pais-mecfs
+    action: added
+  - thread: clinical-characterization-epidemiology
+    entry_id: 2026-12-10_aihw-australian-burden-of-disease-2026-mecfs-top-20
+    action: added
+  - thread: pem-exercise-physiology
+    entry_id: 2026-12-09_puntmann-exercise-advice-post-covid-aha-appraisal-pem
+    action: added
+  - thread: neuroinflammation-brain-changes
+    entry_id: 2026-12-07_singh-thapaliya-noddi-brain-microstructure-mecfs-long-covid
+    action: added
+  - thread: mitochondrial-metabolic-dysfunction
+    entry_id: 2026-12-08_wagner-pbmc-mitochondrial-bioenergetics-post-covid-pem
+    action: added
+en:
+  title: "German Phase I–IIb Trial Call, Australia's AIHW Burden Ranking, AHA Exercise Appraisal & New Bioenergetic/MRI Studies"
+  lead: "Five additions across four threads strengthen research infrastructure, epidemiology, PEM safety boundaries, and mechanistic biology—without delivering a new clinical treatment: Germany's BMFTR opened a Phase I–IIb early clinical trials call for PAIS and ME/CFS (outlines due February 2027), Australia's AIHW ranked ME/CFS among the top 20 causes of non-fatal disease burden for the first time since 2003, a Frankfurt cardiovascular appraisal challenged the 2025 AHA post-COVID exercise statement in favor of PEM control, and two newly accepted studies examined 3T NODDI brain microstructure (ME/CFS vs. Long COVID) and PBMC mitochondrial bioenergetics linked to PEM."
+  highlights:
+    - tag: "Infrastructure & epidemiology"
+      title: "BMFTR launches Phase I–IIb early clinical trials call as Australia's AIHW puts ME/CFS in top 20 non-fatal disease burden"
+      summary: |
+        Under Germany's €500 million National Decade Against Post-Infectious Diseases, the **BMFTR** issued a funding guideline for investigator-initiated **Phase I–IIb clinical trials** in PAIS and ME/CFS covering drug repurposing, novel pharmacological/biomedical therapies, a pediatric module, and mandatory molecular phenotyping (outlines due **February 25, 2027**). Separately, the **Australian Institute of Health and Welfare (AIHW)** quantified ME/CFS as a separate condition for the first time since 2003, placing it **16th for females and 20th for males** in non-fatal disease burden (**57,248 modelled YLDs** in 2026; disability weight **0.649** for very severe ME/CFS), though modelled from pre-pandemic prevalence data that likely underrepresent bedbound patients.
+      links:
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-12-03_bmftr-early-clinical-trials-funding-call-pais-mecfs
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-12-10_aihw-australian-burden-of-disease-2026-mecfs-top-20
+    - tag: "PEM safety boundary"
+      title: "Cardiovascular appraisal challenges 2025 AHA post-COVID exercise guidance and puts PEM stabilization first"
+      summary: |
+        In *Expert Review of Cardiovascular Therapy*, **Valentina Puntmann** (Goethe University Frankfurt) appraised the 2025 American Heart Association Scientific Statement on post-COVID exercise intolerance, arguing that extrapolations from bed-rest deconditioning models and athlete return-to-play registries do not apply to patients with established effort intolerance and **PEM**, and that infrequent Lake Louise-defined myocarditis in athletes does not exclude broader myocardial involvement in persistently symptomatic patients. While a single-author critical review rather than a clinical trial, it reinforces that PEM recognition, clinical stabilization, and individualized pacing must precede exercise advice.
+      links:
+        - thread: pem-exercise-physiology
+          entry_id: 2026-12-09_puntmann-exercise-advice-post-covid-aha-appraisal-pem
+    - tag: "Mechanistic biology"
+      title: "3T NODDI MRI compares ME/CFS and Long COVID directly; PBMC bioenergetics link to PEM severity"
+      summary: |
+        An NCNED Griffith University 3T diffusion MRI (**NODDI**) study (*Frontiers in Neuroscience*, n=38 ME/CFS, n=19 Long COVID, n=32 healthy controls) detected localized microstructural differences in both groups and between ME/CFS and Long COVID (all p-FDR < 0.05), but **no metric correlated with clinical severity** after multiple-comparison correction. In parallel, a Medical University of Innsbruck study (*Frontiers in Molecular Biosciences*) found reduced **PBMC basal mitochondrial respiration** in Post-COVID syndrome correlated with greater PEM, fatigue, and somatic burden alongside a trend toward higher PGC-1α that correlated inversely with basal respiration; both papers are currently accepted provisional abstracts awaiting final full-text publication.
+      links:
+        - thread: neuroinflammation-brain-changes
+          entry_id: 2026-12-07_singh-thapaliya-noddi-brain-microstructure-mecfs-long-covid
+        - thread: mitochondrial-metabolic-dysfunction
+          entry_id: 2026-12-08_wagner-pbmc-mitochondrial-bioenergetics-post-covid-pem
+  what_to_skip_or_caveats: |
+    None of this week's five additions delivers a new treatment, diagnostic test, or clinical trial readout, and none directly studied bedbound very severe ME/CFS. The BMFTR call and AIHW burden report are funding and epidemiological milestones rather than patient outcomes; the AHA exercise appraisal is a single-author review; and both mechanistic papers (NODDI brain MRI and PBMC bioenergetics) are cross-sectional studies currently available only as accepted provisional abstracts (with no clinical correlation surviving FDR correction in the MRI study and no sample size reported yet in the PBMC abstract). If energy is limited, focus on the BMFTR trial call and the AHA exercise-safety appraisal.
+de:
+  title: "BMFTR-Aufruf für frühe klinische Studien, australische AIHW-Krankheitslast, AHA-Trainingskritik & neue Bioenergetik-/MRT-Studien"
+  lead: "Fünf Neuzugänge aus vier Strängen stärken Forschungsinfrastruktur, Epidemiologie, PEM-Sicherheitsgrenzen und mechanistische Biologie – ohne neue klinische Therapie: Das BMFTR startete eine Fördermaßnahme für frühe klinische Studien (Phase I–IIb) zu PAIS und ME/CFS (Skizzenfrist Februar 2027), Australiens AIHW stufte ME/CFS erstmals seit 2003 unter den Top 20 der nicht-tödlichen Krankheitslast ein, eine Frankfurter kardiologische Bewertung widersprach der AHA-Trainingsstellungnahme von 2025 zugunsten von PEM-Schutz, und zwei neu akzeptierte Studien untersuchten 3T-NODDI-Hirnmikrostruktur (ME/CFS vs. Long COVID) sowie PBMC-Mitochondrienatmung im Zusammenhang mit PEM."
+  highlights:
+    - tag: "Infrastruktur & Epidemiologie"
+      title: "BMFTR fördert frühe klinische Studien (Phase I–IIb), während Australiens AIHW ME/CFS in den Top 20 der nicht-tödlichen Krankheitslast listet"
+      summary: |
+        Im Rahmen der mit 500 Millionen Euro ausgestatteten Nationalen Dekade gegen Postinfektiöse Erkrankungen veröffentlichte das **BMFTR** eine Förderrichtlinie für wissenschaftsinitiierte **frühe klinische Studien bis Phase IIb** bei PAIS und ME/CFS – für Drug-Repurposing, neuartige pharmakologische/biomedizinische Ansätze, ein pädiatrisches Modul und vertiefte molekulare Phänotypisierung (Skizzenfrist **25. Februar 2027**). Separat erfasste das **Australian Institute of Health and Welfare (AIHW)** ME/CFS erstmals seit 2003 eigenständig auf **Rang 16 bei Frauen und Rang 20 bei Männern** der nicht-tödlichen Krankheitslast (**57.248 modellierte YLDs** für 2026; Behinderungsgewicht **0,649** für sehr schweres ME/CFS), allerdings modelliert auf präpandemischen Daten mit wahrscheinlicher Untererfassung Bettlägeriger.
+      links:
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-12-03_bmftr-early-clinical-trials-funding-call-pais-mecfs
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-12-10_aihw-australian-burden-of-disease-2026-mecfs-top-20
+    - tag: "PEM-Sicherheitsgrenze"
+      title: "Kardiologische Bewertung kritisiert AHA-Trainingsempfehlungen von 2025 und stellt PEM-Stabilisierung voran"
+      summary: |
+        In *Expert Review of Cardiovascular Therapy* prüfte **Valentina Puntmann** (Goethe-Universität Frankfurt) das AHA Scientific Statement von 2025 zur Belastungsintoleranz nach COVID-19 und kritisierte, dass Übertragungen aus Bettruhe-Dekonditionierungsmodellen und Sportler-Registern nicht für Betroffene mit **PEM** gelten und eine seltene Lake-Louise-Myokarditis bei Athleten keine weitergehende Myokardbeteiligung bei anhaltend Symptomatischen ausschließt. Als kritische Einzelautorinnen-Übersicht ersetzt der Beitrag keine klinische Studie, stützt aber klar den Vorrang von PEM-Erkennung, klinischer Stabilisierung und individuellem Pacing vor Bewegungsempfehlungen.
+      links:
+        - thread: pem-exercise-physiology
+          entry_id: 2026-12-09_puntmann-exercise-advice-post-covid-aha-appraisal-pem
+    - tag: "Mechanistische Biologie"
+      title: "3T-NODDI-MRT vergleicht ME/CFS und Long COVID direkt; PBMC-Bioenergetik korreliert mit PEM-Schwere"
+      summary: |
+        Eine 3T-Diffusions-MRT-Studie (**NODDI**) des NCNED der Griffith University (*Frontiers in Neuroscience*, n = 38 ME/CFS, n = 19 Long COVID, n = 32 Kontrollen) fand regionale Mikrostrukturunterschiede in beiden Gruppen sowie zwischen ME/CFS und Long COVID (alle p-FDR < 0,05), doch **kein Messwert korrelierte nach Korrektur mit der klinischen Schwere**. Parallel fand eine Studie der Medizinischen Universität Innsbruck (*Frontiers in Molecular Biosciences*) eine verminderte **basale Mitochondrienatmung in PBMCs** bei Post-COVID im Zusammenhang mit stärkerer PEM, Fatigue und somatischer Last neben einem Trend zu höherem PGC-1α, das negativ mit der basalen Atmung korrelierte; beide Arbeiten liegen bislang nur als akzeptierte vorläufige Abstracts vor.
+      links:
+        - thread: neuroinflammation-brain-changes
+          entry_id: 2026-12-07_singh-thapaliya-noddi-brain-microstructure-mecfs-long-covid
+        - thread: mitochondrial-metabolic-dysfunction
+          entry_id: 2026-12-08_wagner-pbmc-mitochondrial-bioenergetics-post-covid-pem
+  what_to_skip_or_caveats: |
+    Keiner der fünf Neuzugänge liefert eine neue Therapie, einen Diagnosetest oder Ergebnisse klinischer Studien, und keine Arbeit untersuchte direkt bettlägeriges sehr schweres ME/CFS. Der BMFTR-Förderaufruf und der AIHW-Krankheitslastbericht sind Infrastruktur- und Epidemiologie-Meilensteine ohne direkte Patientenergebnisse; die AHA-Trainingskritik ist eine Einzelautorinnen-Übersicht; und beide mechanistischen Arbeiten (NODDI-Hirn-MRT und PBMC-Bioenergetik) sind Querschnittsstudien, die derzeit nur als akzeptierte vorläufige Abstracts vorliegen (ohne klinische Korrelation nach FDR-Korrektur in der MRT-Studie und noch ohne Fallzahl im PBMC-Abstract). Bei wenig Energie genügen der BMFTR-Studienaufruf und die Einordnung zur AHA-Trainingsgrenze.
