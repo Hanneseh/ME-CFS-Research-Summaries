@@ -1,0 +1,82 @@
+id: "2026-12-20"
+date: "2026-12-20"
+period_from: "2026-12-13"
+period_to: "2026-12-20"
+added_entries:
+  - thread: hyperbaric-oxygen-therapy
+    entry_id: 2026-12-20_boet-hbot-long-covid-living-systematic-review
+    action: added
+  - thread: pem-exercise-physiology
+    entry_id: 2026-12-15_ter-meer-wearable-guided-pacing-long-covid-rct-preprint
+    action: added
+  - thread: neuroinflammation-brain-changes
+    entry_id: 2026-12-08_dooms-ku-leuven-multimodal-immune-brain-axis-mecfs-preprint
+    action: added
+  - thread: vascular-endothelial-microclots
+    entry_id: 2026-12-13_berentschot-prolonged-long-covid-microvascular-sto2-angiogenesis
+    action: added
+  - thread: clinical-characterization-epidemiology
+    entry_id: 2026-12-01_floridia-italian-multicenter-long-covid-nice-cfs-cohort
+    action: added
+en:
+  title: "HBOT Living Review Harm Signal, Null Wearable-Pacing RCT, KU Leuven Immune-Brain Preprint & Severe Long COVID Microvascular Counterweight"
+  lead: "Five additions across five threads provide important reality checks rather than treatment breakthroughs: a living systematic review rated hyperbaric oxygen therapy (HBOT) evidence in Long COVID as low to very low certainty and flagged functional deterioration in severely affected or PEM patients; a 967-participant remote RCT preprint found consumer Garmin wearables plus pacing guides did not outperform basic pacing education at three months; KU Leuven's large multimodal ME/CFS preprint found no group-level TSPO PET or MRS neuroinflammation but globally reduced plasma-to-brain tracer influx (K1); a severe prolonged Long COVID cohort showed lower resting tissue oxygenation without sublingual microcirculatory failure; and an Italian multicenter cohort illustrated how strict NICE criteria affect post-COVID ME/CFS prevalence."
+  highlights:
+    - tag: "Treatment & safety"
+      title: "HBOT living systematic review finds conflicting RCTs, low-to-very-low certainty, and a deterioration signal in severe/PEM patients"
+      summary: |
+        In *Diving and Hyperbaric Medicine*, **Boet et al.** synthesized 12 publications from eight Long COVID cohorts (**639 patients**, including **3 RCTs** with 95 HBOT-treated participants) and rated overall GRADE certainty as **low to very low**. While one Israeli 40-session RCT and observational registries reported improvements, two European sham-controlled 10-session RCTs found no significant benefit, and a minority of patients—particularly those with **severe symptoms or PEM**—experienced functional deterioration.
+      links:
+        - thread: hyperbaric-oxygen-therapy
+          entry_id: 2026-12-20_boet-hbot-long-covid-living-systematic-review
+    - tag: "Pacing & wearables"
+      title: "Large remote RCT preprint (n=967) shows consumer wearables and written pacing guides did not beat basic pacing education"
+      summary: |
+        In a Research Square preprint (**NCT05741112**, **967 evaluable adults** across Long COVID, ME, and POTS), **Ter Meer et al.** found no statistically significant 3-month benefit of providing a Garmin wearable and wearable-pacing guides over basic pacing education on relapse frequency, symptom severity, pain, or quality of life—despite high device use (95.3% shared data on ~6.2 days/week; 86.7% reported using the watch for symptom management). Both arms improved modestly over time, while daily steps did not decrease and two-thirds did not use the written guides.
+      links:
+        - thread: pem-exercise-physiology
+          entry_id: 2026-12-15_ter-meer-wearable-guided-pacing-long-covid-rct-preprint
+    - tag: "Mechanisms & cohorts"
+      title: "KU Leuven multimodal ME/CFS preprint questions uniform neuroinflammation; severe Long COVID cohort refines microvascular model"
+      summary: |
+        In **117 ME/CFS patients vs. 56 controls**, **Dooms et al.** (medRxiv) found no group-level elevation in **18F-DPA-714 TSPO PET** or **MRS** neuroinflammation markers, but detected globally reduced plasma-to-brain tracer influx (**K1**, p=0.006), altered right posterior insula–DMN connectivity, and an exploratory hsCRP–neuroinflammation link. Separately, **Berentschot et al.** (*Angiogenesis*, **53 severe prolonged Long COVID patients with PEM** vs. 52 controls) found lower resting tissue oxygenation (**StO2**, 68% vs. 75%) without sublingual microcirculatory dysfunction or raised circulating endothelial/angiogenesis markers, while **Floridia et al.** (n=1,525) documented low strict 4-criterion NICE CFS frequency (0.8%) alongside major disability even with partial criteria.
+      links:
+        - thread: neuroinflammation-brain-changes
+          entry_id: 2026-12-08_dooms-ku-leuven-multimodal-immune-brain-axis-mecfs-preprint
+        - thread: vascular-endothelial-microclots
+          entry_id: 2026-12-13_berentschot-prolonged-long-covid-microvascular-sto2-angiogenesis
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-12-01_floridia-italian-multicenter-long-covid-nice-cfs-cohort
+  what_to_skip_or_caveats: |
+    This week's additions deliver sobering negative and boundary-setting findings rather than a new treatment. Two of the five additions (the wearable-pacing RCT and KU Leuven's multimodal immune-brain study) are non-peer-reviewed preprints, and severely affected bedbound ME/CFS patients remained structurally excluded from the hospital-imaging, upright microvascular, and HBOT trial designs. If energy is limited, prioritize the HBOT living systematic review and the wearable-pacing RCT, which directly help avoid costly or exhausting interventions with unproven benefit.
+de:
+  title: "HBOT-Living-Review mit Verschlechterungssignal, Null-RCT zu Wearable-Pacing, KU-Leuven-Immun-Hirn-Preprint & Mikrozirkulations-Gegengewicht"
+  lead: "Fünf Neuzugänge aus fünf Strängen liefern wichtige Realitätschecks statt neuer Therapiedurchbrüche: Ein Living Systematic Review stufte die Evidenz zur hyperbaren Sauerstofftherapie (HBOT) bei Long COVID als niedrig bis sehr niedrig ein und dokumentierte funktionelle Verschlechterungen bei schwer Betroffenen oder PEM; ein Remote-RCT-Preprint mit 967 Auswertbaren fand nach drei Monaten keinen Vorteil von Garmin-Wearables samt Pacing-Anleitungen gegenüber allgemeiner Pacing-Aufklärung; ein großes multimodales KU-Leuven-Preprint fand bei ME/CFS keine Gruppen-Neuroinflammation im TSPO-PET oder MRS, aber einen global verringerten Tracer-Einstrom (K1); eine schwere langjährige Long-COVID-Kohorte zeigte geringere Ruhe-Gewebeoxygenierung ohne sublinguale Mikrozirkulationsstörung; und eine italienische Klinik-Kohorte verdeutlichte den Einfluss strenger NICE-Kriterien auf Prävalenzschätzungen."
+  highlights:
+    - tag: "Therapie & Sicherheit"
+      title: "HBOT-Living-Review zeigt widersprüchliche RCTs, niedrige bis sehr niedrige Evidenz und ein Verschlechterungssignal bei schwer Betroffenen oder PEM"
+      summary: |
+        In *Diving and Hyperbaric Medicine* werteten **Boet et al.** zwölf Publikationen aus acht Long-COVID-Kohorten (**639 Betroffene**, darunter **3 RCTs** mit 95 HBOT-Behandelten) aus und bewerteten die GRADE-Evidenzsicherheit als **niedrig bis sehr niedrig**. Während eine israelische RCT mit 40 Sitzungen und offene Register Besserungen berichteten, zeigten zwei europäische schein-kontrollierte RCTs mit 10 Sitzungen keinen signifikanten Nutzen – und ein Teil der Betroffenen, besonders mit **schweren Symptomen oder PEM**, verschlechterte sich funktionell.
+      links:
+        - thread: hyperbaric-oxygen-therapy
+          entry_id: 2026-12-20_boet-hbot-long-covid-living-systematic-review
+    - tag: "Pacing & Wearables"
+      title: "Großes Remote-RCT-Preprint (n = 967) zeigt keinen Vorteil von Verbraucher-Wearables und Pacing-Materialien gegenüber Basisaufklärung"
+      summary: |
+        In einem Research-Square-Preprint (**NCT05741112**, **967 auswertbare Erwachsene** mit Long COVID, ME oder POTS) fanden **Ter Meer et al.** nach drei Monaten keinen statistisch signifikanten Vorteil einer Garmin-Smartwatch samt Wearable-Pacing-Anleitungen gegenüber allgemeiner Pacing-Aufklärung bei Rückfällen, Symptomschwere, Schmerzen oder Lebensqualität – trotz hoher Gerätenutzung (95,3 % teilten Daten an ~6,2 Tagen/Woche; 86,7 % nutzten die Uhr nach eigener Angabe zum Symptommanagement). Beide Gruppen besserten sich leicht im Verlauf, während die Schrittzahlen nicht sanken und zwei Drittel die schriftlichen Materialien nicht nutzten.
+      links:
+        - thread: pem-exercise-physiology
+          entry_id: 2026-12-15_ter-meer-wearable-guided-pacing-long-covid-rct-preprint
+    - tag: "Mechanismen & Kohorten"
+      title: "Multimodales KU-Leuven-Preprint relativiert einheitliche Neuroinflammation; schwere Long-COVID-Kohorte differenziert Gefäßmodell"
+      summary: |
+        Bei **117 ME/CFS-Betroffenen gegenüber 56 Kontrollen** fanden **Dooms et al.** (medRxiv) keine Gruppenerhöhung von **18F-DPA-714-TSPO-PET**- oder **MRS**-Neuroinflammationsmarkern, wohl aber einen global verringerten Plasma-zu-Gehirn-Tracer-Einstrom (**K1**, p = 0,006), veränderte Konnektivität zwischen rechter posteriorer Insula und DMN sowie eine explorative Kopplung an peripheres hsCRP. Separat dokumentierten **Berentschot et al.** (*Angiogenesis*, **53 schwer und langjährig von Long COVID mit PEM Betroffene** vs. 52 Kontrollen) eine niedrigere Ruhe-Gewebesauerstoffsättigung (**StO2**, 68 % vs. 75 %) ohne sublinguale Mikrozirkulationsstörung oder erhöhte Endothel-/Angiogenese-Blutmarker, während **Floridia et al.** (n = 1.525) eine niedrige strenge Vier-Kriterien-NICE-Rate (0,8 %) bei hoher Funktionseinschränkung schon ab einem Kriterium zeigten.
+      links:
+        - thread: neuroinflammation-brain-changes
+          entry_id: 2026-12-08_dooms-ku-leuven-multimodal-immune-brain-axis-mecfs-preprint
+        - thread: vascular-endothelial-microclots
+          entry_id: 2026-12-13_berentschot-prolonged-long-covid-microvascular-sto2-angiogenesis
+        - thread: clinical-characterization-epidemiology
+          entry_id: 2026-12-01_floridia-italian-multicenter-long-covid-nice-cfs-cohort
+  what_to_skip_or_caveats: |
+    Diese Woche liefert nüchterne Negativ- und Abgrenzungsbefunde statt einer neuen Therapie. Zwei der fünf Neuzugänge (das Wearable-Pacing-RCT und die multimodale KU-Leuven-Studie) sind noch nicht begutachtete Preprints, und bettlägerige sehr schwer von ME/CFS Betroffene blieben in den Klinik-Bildgebungs-, Stehtest- und HBOT-Studiendesigns strukturell ausgeschlossen. Bei knapper Energie genügen das HBOT-Living-Review und das Wearable-Pacing-RCT, da beide helfen, teure oder belastende Maßnahmen ohne belegten Zusatznutzen zu vermeiden.
